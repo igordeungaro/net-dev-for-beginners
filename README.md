@@ -274,3 +274,12 @@ If you have product feedback or errors while building visit:
 ## License
 
 This repository is licensed under the MIT license. See the [LICENSE](LICENSE) file for more information.
+
+---
+
+### Créditos e fonte original
+
+Este repositório é um fork de [microsoft/Web-Dev-For-Beginners](https://github.com/microsoft/Web-Dev-For-Beginners), criado e mantido pelos autores originais. Todo o crédito é deles.  
+Licença: MIT License (mantida sem alterações).
+
+**Fonte original:** https://github.com/microsoft/Web-Dev-For-Beginners
